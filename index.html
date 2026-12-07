@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nimisha Singhal | Electrical Engineering, IIT Jodhpur</title>
+<meta name="description" content="Portfolio of Nimisha Singhal: computer vision, full-stack and systems projects.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="curtain" aria-hidden="true"><span>N.S.</span></div>
+<div class="progress" aria-hidden="true"></div>
+
+<nav class="nav" aria-label="Main">
+  <a href="#top" class="nav__logo">NS</a>
+  <a href="#about">About</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact" class="nav__cta">Contact</a>
+</nav>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <p class="hero__role">B.Tech Electrical Engineering · IIT Jodhpur</p>
+      <h1 class="hero__name"><span>Nimisha</span> <span>Singhal</span></h1>
+      <p class="hero__lead">I build things that see, listen and compute: drone detection models, real-time transcription tools and graph-based analysis software.</p>
+      <div class="hero__actions">
+        <a class="btn btn--solid" href="#projects">View projects</a>
+        <a class="btn" href="assets/Nimisha_Singhal_Resume.pdf" target="_blank" rel="noopener">Download résumé</a>
+      </div>
+    </div>
+    <div class="float float--a" data-depth="30"><b>97.2%</b><small>detection precision</small></div>
+    <div class="float float--b" data-depth="-20"><b>8.64</b><small>CGPA</small></div>
+    <div class="float float--c" data-depth="45"><b>3</b><small>shipped projects</small></div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="wrap grid">
+      <h2 class="reveal">About</h2>
+      <div class="reveal">
+        <p class="lede">I’m a second-year Electrical Engineering student at IIT Jodhpur who enjoys turning algorithms into working software, from computer vision to backend systems.</p>
+        <p>My work spans machine learning research, full-stack development and C++ systems programming. I like projects with a clear problem, measurable results and clean engineering behind them.</p>
+        <div class="edu">
+          <div><span>B.Tech, Electrical Engineering</span><em>IIT Jodhpur · 2025–Present</em><b>CGPA 8.64</b></div>
+          <div><span>Senior Secondary, CBSE</span><em>2024</em><b>95.2%</b></div>
+          <div><span>Secondary, CBSE</span><em>2022</em><b>98.4%</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <div class="wrap grid">
+      <h2 class="reveal">Experience</h2>
+      <article class="reveal job">
+        <header><h3>Undergraduate Research Intern</h3><span>Aug – Nov 2026 · IIT Jodhpur</span></header>
+        <ul>
+          <li>Built a 6,000-image drone detection dataset by extracting 2,500+ frames from 10+ videos with OpenCV and annotating them in Roboflow.</li>
+          <li>Trained a YOLO model for 300 epochs with transfer learning, reaching 97.2% precision on a held-out test split.</li>
+          <li>Benchmarked with Precision, Recall, mAP@50 and mAP@50–95.</li>
+          <li>Implemented an end-to-end video inference pipeline with real-time bounding-box overlays.</li>
+        </ul>
+        <p class="tags"><i>Python</i><i>PyTorch</i><i>YOLO</i><i>OpenCV</i><i>Roboflow</i></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="wrap">
+      <h2 class="reveal">Selected projects</h2>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="card__date">Nov 2026 – Present</span>
+          <h3>MeetMind</h3>
+          <p class="card__sub">AI-powered meeting minutes assistant</p>
+          <ul>
+            <li>Manifest V3 Chrome extension capturing Google Meet audio in real time.</li>
+            <li>Live speech-to-text with Deepgram and FastAPI WebSockets, streamed in 1-second chunks.</li>
+            <li>PostgreSQL storage with SQLAlchemy and 3 REST endpoints for meetings and transcripts.</li>
+          </ul>
+          <p class="tags"><i>React</i><i>TypeScript</i><i>FastAPI</i><i>PostgreSQL</i></p>
+          <a class="card__link" href="https://github.com/YOUR-USERNAME/meetmind" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article class="card reveal">
+          <span class="card__date">Aug – Nov 2026</span>
+          <h3>FraudLink</h3>
+          <p class="card__sub">Transaction network explorer and suspicious relationship analyzer</p>
+          <ul>
+            <li>Menu-driven C++17 app exploring networks of 1000+ accounts with O(1) average hash lookup.</li>
+            <li>BFS and DFS to analyse 20 suspicious clusters linked by shared devices.</li>
+            <li>Adjacency-list model, CSV ingestion and 10,000 synthetic transactions for scale testing.</li>
+          </ul>
+          <p class="tags"><i>C++17</i><i>Graphs</i><i>Hashing</i><i>STL</i></p>
+          <a class="card__link" href="https://github.com/YOUR-USERNAME/fraudlink" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article class="card reveal">
+          <span class="card__date">Jan – Mar 2026</span>
+          <h3>Aether</h3>
+          <p class="card__sub">Graphical command-line interface simulator</p>
+          <ul>
+            <li>Unix-like terminal emulator with a Raylib interface and 5 working shell commands.</li>
+            <li>Path navigation, recursive traversal and file-type classification on std::filesystem.</li>
+            <li>Quoted-string parsing and structured output across 3 input types.</li>
+          </ul>
+          <p class="tags"><i>C++</i><i>Raylib</i><i>STL</i></p>
+          <a class="card__link" href="https://github.com/YOUR-USERNAME/aether" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="wrap grid">
+      <h2 class="reveal">Skills</h2>
+      <dl class="skills reveal">
+        <div><dt>Languages</dt><dd>C, C++17, Python, JavaScript, TypeScript, HTML, CSS</dd></div>
+        <div><dt>Frameworks</dt><dd>React, FastAPI, PyTorch, YOLO, OpenCV, Raylib, NumPy, Pandas, Scikit-learn, Matplotlib</dd></div>
+        <div><dt>Backend</dt><dd>PostgreSQL, SQLAlchemy, REST APIs, WebSockets, Deepgram API</dd></div>
+        <div><dt>Tools</dt><dd>Git, GitHub, Jupyter, Google Colab, Roboflow, PyCharm</dd></div>
+        <div><dt>Core concepts</dt><dd>Data structures and algorithms, OOP, object detection, transfer learning</dd></div>
+        <div><dt>Leadership</dt><dd>Assistant Head, Public Relations, Prometeo (IIT Jodhpur Techfest) · Training and Placement Cell support team</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="wrap reveal">
+      <h2>Let’s build something together.</h2>
+      <a class="contact__mail" href="mailto:nimisha9002@gmail.com">nimisha9002@gmail.com</a>
+      <p class="contact__links">
+        <a href="tel:+919728932579">+91 97289 32579</a>
+        <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/YOUR-USERNAME" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://leetcode.com/YOUR-USERNAME" target="_blank" rel="noopener">LeetCode</a>
+        <a href="https://codeforces.com/profile/YOUR-USERNAME" target="_blank" rel="noopener">Codeforces</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">© 2026 Nimisha Singhal</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
