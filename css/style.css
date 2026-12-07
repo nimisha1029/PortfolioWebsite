@@ -128,3 +128,105 @@ body.ready .float{animation:fade 1.2s ease 1.9s forwards}
   *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
   html{scroll-behavior:auto}
 }
+
+
+/* ==========================
+   TOOLKIT SECTION
+========================== */
+
+.toolkit-heading {
+  margin-bottom: 2.5rem;
+}
+
+.toolkit-heading h2 {
+  margin-bottom: 0.7rem;
+}
+
+.toolkit-heading > p {
+  color: var(--muted, #999);
+  font-size: 0.95rem;
+}
+
+.toolkit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.toolkit-card {
+  position: relative;
+  padding: 1.8rem;
+  border: 1px solid rgba(180, 160, 130, 0.2);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.025);
+  transition: transform 0.3s ease,
+              border-color 0.3s ease,
+              background 0.3s ease;
+}
+
+.toolkit-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(180, 160, 130, 0.55);
+  background: rgba(255, 255, 255, 0.055);
+}
+
+.toolkit-number {
+  display: block;
+  margin-bottom: 1.1rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  opacity: 0.55;
+}
+
+.toolkit-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.65rem;
+}
+
+.toolkit-card > p {
+  font-size: 0.86rem;
+  line-height: 1.7;
+  opacity: 0.7;
+  margin-bottom: 1.4rem;
+}
+
+.toolkit-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.toolkit-tags span {
+  display: inline-block;
+  padding: 0.38rem 0.7rem;
+  border: 1px solid rgba(180, 160, 130, 0.22);
+  border-radius: 5px;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  transition: background 0.25s ease,
+              border-color 0.25s ease;
+}
+
+.toolkit-tags span:hover {
+  border-color: rgba(180, 160, 130, 0.6);
+  background: rgba(180, 160, 130, 0.1);
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .toolkit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 560px) {
+  .toolkit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .toolkit-card {
+    padding: 1.5rem;
+  }
+}
+
