@@ -16,7 +16,6 @@ ul{list-style:none}
 h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1}
 h2{font-size:clamp(2rem,4vw,2.75rem);color:var(--gold)}
 h3{font-size:1.65rem}
-
 /* load curtain + progress */
 .curtain{position:fixed;inset:0;z-index:100;background:var(--bg2);display:grid;place-items:center;transition:transform 1s var(--ease) .5s}
 .curtain span{font:italic 400 2.5rem var(--serif);color:var(--gold);letter-spacing:.1em;transition:opacity .4s}
