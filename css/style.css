@@ -84,9 +84,28 @@ body.ready .curtain span{opacity:0}
   gap: .85rem;
 }
 
-.btn{padding:.85rem 1.75rem;border-radius:999px;border:1px solid var(--line);font-weight:500;font-size:.95rem;transition:transform .4s var(--ease),background .3s,border-color .3s}
-.btn:hover{transform:translateY(-3px);border-color:var(--gold)}
-.btn--solid{background:var(--gold);color:var(--bg);border-color:var(--gold)}
+.btn {
+  padding: .75rem 1.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-weight: 500;
+  font-size: .9rem;
+  transition: transform .4s var(--ease),
+              background .3s,
+              border-color .3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+}
+
+.btn--solid {
+  background: var(--gold);
+  color: var(--bg);
+  border-color: var(--gold);
+}
+
 /* entrance: the one orchestrated moment */
 .hero__role,.hero__lead,.hero__actions,.float{opacity:0}
 .hero__name span{transform:translateY(105%);opacity:0}
