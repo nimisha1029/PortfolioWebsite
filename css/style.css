@@ -34,8 +34,21 @@ body.ready .curtain span{opacity:0}
 
 /* hero */
 .hero{min-height:100svh;display:grid;align-items:center;position:relative;padding:7rem 0 4rem;overflow:hidden}
-.hero__glow{position:absolute;width:60vmax;height:60vmax;right:-20vmax;top:-15vmax;border-radius:50%;
-  background:radial-gradient(circle,rgba(205,185,138,.18),transparent 65%);animation:drift 14s ease-in-out infinite alternate}
+
+.hero__glow {
+  position: absolute;
+  width: 65vmax;
+  height: 65vmax;
+  right: -25vmax;
+  top: -10vmax;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(205,185,138,.12),
+    transparent 68%
+  );
+  animation: drift 14s ease-in-out infinite alternate;
+}
 
 .hero__inner {
   width: min(1080px, 100% - 3rem);
