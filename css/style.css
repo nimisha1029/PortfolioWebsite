@@ -332,3 +332,41 @@ body.ready .float{animation:fade 1.2s ease 1.9s forwards}
   }
 }
 
+/* HERO FINAL OVERRIDES */
+
+.hero__inner {
+    max-width: 1080px;
+    padding-top: 1rem;
+}
+
+.hero__name {
+    font-size: clamp(4rem, 9vw, 7.8rem) !important;
+    line-height: 0.88;
+    letter-spacing: -0.035em;
+}
+
+.hero__name span:nth-child(2) {
+    padding-left: 0.38em;
+}
+
+.hero__lead {
+    max-width: 38rem;
+    font-size: 1.05rem;
+    line-height: 1.9;
+    margin: 1.8rem 0 2rem;
+}
+
+.hero__role {
+    font-size: 0.9rem;
+    margin-bottom: 1.8rem;
+}
+
+.btn {
+    padding: 0.75rem 1.55rem;
+    font-size: 0.9rem;
+}
+
+.hero__glow {
+    opacity: 0.8;
+}
+
