@@ -473,6 +473,227 @@ body.ready .hero__bottom {
   }
 }
 
+/* ========================================
+   ORIGINAL PORTFOLIO SECTION STYLES
+======================================== */
+
+.section {
+  padding: clamp(5rem, 12vw, 9rem) 0;
+  border-top: 1px solid var(--line);
+}
+
+.lede {
+  font: 400 clamp(1.5rem, 3vw, 2rem)/1.35 var(--serif);
+  margin-bottom: 1.5rem;
+}
+
+.edu {
+  margin-top: 2.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.edu div {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr auto;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+  align-items: baseline;
+}
+
+.edu em {
+  color: var(--mute);
+  font-style: normal;
+  font-size: .95rem;
+}
+
+.edu b {
+  font: 500 1.25rem var(--serif);
+  color: var(--gold);
+}
+
+.job header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-bottom: 1.25rem;
+}
+
+.job header span,
+.card__date {
+  color: var(--mute);
+  font-size: .9rem;
+}
+
+.job li,
+.card li {
+  position: relative;
+  padding-left: 1.25rem;
+  margin-bottom: .6rem;
+  color: #cfd2d9;
+}
+
+.job li::before,
+.card li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .8em;
+  width: 6px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: 1.25rem;
+}
+
+.tags i {
+  font-style: normal;
+  font-size: .8rem;
+  padding: .25rem .8rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--mute);
+}
+
+/* PROJECT CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  background: linear-gradient(160deg, var(--bg2), var(--bg));
+  border: 1px solid var(--line);
+  transition: opacity 1s var(--ease),
+              transform .6s var(--ease),
+              border-color .4s,
+              box-shadow .6s var(--ease);
+}
+
+.card.in:hover {
+  transform: translateY(-8px);
+  border-color: rgba(205,185,138,.45);
+  box-shadow: 0 40px 70px -35px #000;
+}
+
+.card h3 {
+  margin: .5rem 0 .25rem;
+}
+
+.card__sub {
+  color: var(--gold);
+  font-size: .95rem;
+  margin-bottom: 1.25rem;
+  line-height: 1.5;
+}
+
+.card .tags {
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+.card__link {
+  margin-top: 1.5rem;
+  font-weight: 500;
+  border-bottom: 1px solid var(--gold);
+  align-self: flex-start;
+  padding-bottom: 2px;
+}
+
+/* SKILLS */
+
+.skills div {
+  display: grid;
+  grid-template-columns: 9rem 1fr;
+  gap: 1rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.skills div:first-child {
+  border-top: 1px solid var(--line);
+}
+
+.skills dt {
+  font: 500 1.2rem var(--serif);
+  color: var(--gold);
+}
+
+.skills dd {
+  color: #cfd2d9;
+}
+
+/* CONTACT AND FOOTER */
+
+.contact {
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: clamp(2.2rem, 6vw, 4.5rem);
+  color: var(--ink);
+  margin-bottom: 2rem;
+}
+
+.contact__mail {
+  font: italic 400 clamp(1.4rem, 4vw, 2.5rem) var(--serif);
+  color: var(--gold);
+  border-bottom: 1px solid currentColor;
+  transition: opacity .3s;
+  overflow-wrap: anywhere;
+}
+
+.contact__mail:hover {
+  opacity: .7;
+}
+
+.contact__links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .5rem 2rem;
+  margin-top: 3rem;
+  color: var(--mute);
+}
+
+.contact__links a:hover {
+  color: var(--ink);
+}
+
+.footer {
+  padding: 2rem;
+  text-align: center;
+  color: var(--mute);
+  font-size: .85rem;
+  border-top: 1px solid var(--line);
+}
+
+/* REVEAL ON SCROLL */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 1s var(--ease), transform 1s var(--ease);
+}
+
+.reveal.in {
+  opacity: 1;
+  transform: none;
+}
+
 /* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
@@ -586,6 +807,13 @@ body.ready .hero__bottom {
   .toolkit-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .edu div {
+  grid-template-columns: 1fr auto;
+}
+
+.edu em {
+  grid-column: 1;
+}
 }
 
 /* Mobile */
@@ -597,4 +825,8 @@ body.ready .hero__bottom {
   .toolkit-card {
     padding: 1.5rem;
   }
+  .skills div {
+  grid-template-columns: 1fr;
+  gap: .25rem;
+}
 }
