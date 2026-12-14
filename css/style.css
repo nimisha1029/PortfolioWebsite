@@ -187,16 +187,45 @@ body.ready .float{animation:fade 1.2s ease 1.9s forwards}
 @keyframes bob{50%{transform:translateY(-14px)}}
 @keyframes drift{to{transform:translate(-6vmax,6vmax)}}
 
-@media (max-width:860px){
-  .grid{grid-template-columns:1fr;gap:1.5rem}
-  .float{display:none}
-  .edu div{grid-template-columns:1fr auto}.edu em{grid-column:1}
-  .hero__name span:nth-child(2){padding-left:.3em}
+
+@media (max-width: 860px) {
+  .hero__name {
+    font-size: clamp(4rem, 12vw, 7rem);
+  }
+
+  .hero__name span:nth-child(2) {
+    padding-left: .3em;
+  }
 }
-@media (max-width:560px){
-  .nav a:not(.nav__logo):not(.nav__cta):not([href="#projects"]){display:none}
-  .skills div{grid-template-columns:1fr;gap:.25rem}
+
+@media (max-width: 560px) {
+  .hero {
+    min-height: 90svh;
+    padding: 8rem 0 4rem;
+  }
+
+  .hero__name {
+    font-size: clamp(3.6rem, 15vw, 5.5rem);
+  }
+
+  .hero__role {
+    font-size: .8rem;
+  }
+
+  .hero__lead {
+    font-size: .98rem;
+    line-height: 1.8;
+  }
+
+  .hero__actions {
+    gap: .7rem;
+  }
+
+  .btn {
+    padding: .7rem 1.2rem;
+  }
 }
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
   html{scroll-behavior:auto}
