@@ -369,7 +369,3 @@ body.ready .float{animation:fade 1.2s ease 1.9s forwards}
 .hero__glow {
     opacity: 0.8;
 }
-
-body {
-    background: red !important;
-}
